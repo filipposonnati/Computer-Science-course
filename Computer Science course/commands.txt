@@ -1,0 +1,8 @@
+cat main.cpp
+leggere file
+
+od -c main.cpp
+leggere fie in binario
+
+pwd
+percorso
